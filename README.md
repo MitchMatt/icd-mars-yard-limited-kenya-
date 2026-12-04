@@ -51,4 +51,4 @@ This is a front-end concept. The following items are placeholders:
 
 ## Licence
 
-No open-source licence has been applied. All rights are reserved by the author unless stated otherwise.
+The code in this repository is released under the [MIT Licence](LICENSE). The company name and any future brand assets are not covered by this licence.
